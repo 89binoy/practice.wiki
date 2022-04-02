@@ -22,6 +22,13 @@
 
       <button id="btn">Convert</button><br /><br /><br />
 
+      <label for="output_types">Select output type:</label>
+      <select name="output_types" id="output_types">
+        <option value="binary">Binary</option>
+        <option value="decimal">Decimal</option>
+        <option value="octal">Octal</option>
+        <option value="hexa">Hexa-decimal</option>
+      </select>
       <label for="output"> number is: </label>
       <p id="output">""</p>
     </form>
